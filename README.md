@@ -1,12 +1,6 @@
 # nodejs1-project
 weather forcast application
 
-Following tasks are performed in this project application.
-
-            1.Register on Open Weather Map website.
-
-            2.Generate a weather app in nodejs using express command line tool
-
-            3.Create an HTML form and a table to display data
- 
-            4.Create a /weather route to fetch weather for a city
+1. Run the Node.Js project.
+2. Input the name of city, for example "London".
+3. Hit Enter to see live Whether Forecast (using the OpenWeatherMap API)
